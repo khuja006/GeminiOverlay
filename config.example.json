@@ -1,0 +1,19 @@
+{
+  "config_version": 3,
+  "api_keys": [],
+  "active_key_index": 0,
+  "model_id": "gemini-2.5-flash",
+  "window_x": null,
+  "window_y": 24,
+  "opacity": 0.94,
+  "history_limit": 8,
+  "max_tool_steps": 15,
+  "web_bridge_cdp_url": "http://127.0.0.1:9222",
+  "hotkeys": {
+    "toggle_expand": "ctrl+alt+space",
+    "snip_translate": "ctrl+alt+q",
+    "error_doctor": "ctrl+alt+e",
+    "voice_command": "ctrl+alt+v",
+    "toggle_hide": "ctrl+alt+h"
+  }
+}

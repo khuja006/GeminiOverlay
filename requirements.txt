@@ -1,0 +1,9 @@
+google-genai
+pillow
+pynput
+pywin32
+comtypes
+playwright
+sounddevice
+numpy
+scipy
